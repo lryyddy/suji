@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">素记</string>
+    <string name="widget_label">素记 · 快捷记一笔 (1×1)</string>
+    <string name="widget_description">1×1 精致记账入口，一键呼出半屏悬浮记账</string>
+    <string name="widget_square_label">素记 · 月度卡片 (2×2)</string>
+    <string name="widget_square_description">2×2 素雅账单卡片，展示本月与今日支出，底部一键记一笔</string>
+</resources>

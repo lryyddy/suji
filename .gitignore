@@ -1,0 +1,14 @@
+*.apk
+*.aab
+*.jks
+*.keystore
+keystore.properties
+local.properties
+代码审查报告.md
+.gradle/
+.kotlin/
+.idea/
+build/
+app/build/
+captures/
+.DS_Store
